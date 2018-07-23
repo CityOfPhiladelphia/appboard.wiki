@@ -14,6 +14,7 @@ Appboard uses components and functions from other libraries created by the City 
 
 ### Components -- from the repo [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
 
+* [Topic](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)
 * [Badge](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge)
 * [Badge-Custom](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge-Custom)
 * [Callout](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Callout)
