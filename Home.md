@@ -10,7 +10,7 @@ Appboard uses components and functions from other libraries created by the City 
 * ### [phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch)
 
 ## Guide
-## [Topic Panel](https://github.com/CityOfPhiladelphia/appboard/wiki/Appboard-Topic-Panel)
+## [Component Design](https://github.com/CityOfPhiladelphia/appboard/wiki/Appboard-Component-Design)
 
 ### Components -- from the repo [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
 
