@@ -9,6 +9,17 @@ Appboard uses components and functions from other libraries created by the City 
 * ### [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
 * ### [phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch)
 
+## Tutorials
+
+The following tutorials will walk you through the basic steps of adding an Appboard component to existing applications:
+
+### [Getting started with a non-bundled project](https://github.com/CityOfPhiladelphia/appboard/wiki/Getting-started-with-a-non-bundled-project)
+
+### [Getting started with a bundled project](https://github.com/CityOfPhiladelphia/appboard/wiki/Getting-started-with-a-bundled-project)
+
+### [How to fill out main.js](https://github.com/CityOfPhiladelphia/appboard/wiki/How-to-fill-out-main.js)
+
+
 ## Guide
 ## [Component Design](https://github.com/CityOfPhiladelphia/appboard/wiki/Appboard-Component-Design)
 
