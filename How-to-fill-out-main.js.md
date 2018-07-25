@@ -1,8 +1,8 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
+### [Back To Home](https://github.com/CityOfPhiladelphia/appboard/wiki)
 
 ## Configuration
 
-Mapboard provides a library of options and pre-built components for displaying your data.
+Appboard provides a library of options and pre-built components for displaying your data.
 
 ### Basic options
 
@@ -14,10 +14,10 @@ Allows you to specify the URL of a "base" config file with common settings for y
 
 #### `rootStyle`
 
-Used to pass in CSS styles for the Mapboard container.
+Used to pass in CSS styles for the Appboard container.
 
     rootStyle: {
-      // give the mapboard a height of 600 pixels
+      // give the appboard a height of 600 pixels
       height: '600px'
     }
 
@@ -32,8 +32,8 @@ Defines APIs used to pull data and related records for an address.
         url: 'https://data.phila.gov/resource/w7rb-qrn8.json',
         // query string parameters to be added to the url
         params: {
-          // each param is mapped to a function that gets passed the current 
-          // address feature. use attributes from this feature to form data queries. 
+          // each param is mapped to a function that gets passed the current
+          // address feature. use attributes from this feature to form data queries.
           // in this case, a param of `?parcel_number=<opa_account_num>` will be
           // appended to the url.
           parcel_number: function (feature) { return feature.properties.opa_account_num; }
@@ -59,7 +59,7 @@ Defines topics to be rendered in the topic panel. This takes an array of objects
         icon: 'map-marker',
         // the full name of the topic
         label: 'Property Assessments',
-        // keys for all of the data sources required for this topic (see 
+        // keys for all of the data sources required for this topic (see
         `dataSources` option above).
         dataSources: ['opa'],
         // the key for the basemap to show with this topic. basemaps are
@@ -92,7 +92,7 @@ The basic pattern for components is:
       }
     }
 
-Each component contains named placeholders, called *slots*, that tell Mapboard how to source the actual data to be rendered. In the example above, there's just one slot with a static block of text. Slots can also be mapped to a function that receives the app state, which in turn provides access to API responses (see `dataSources` section above). For example, to show a badge with the property assessment account:
+Each component contains named placeholders, called *slots*, that tell Appboard how to source the actual data to be rendered. In the example above, there's just one slot with a static block of text. Slots can also be mapped to a function that receives the app state, which in turn provides access to API responses (see `dataSources` section above). For example, to show a badge with the property assessment account:
 
     {
       type: 'badge',
@@ -105,6 +105,6 @@ Each component contains named placeholders, called *slots*, that tell Mapboard h
 
 #### `defaultAddress`
 
-Specifies which address to open Mapboard to after initialization.
+Specifies which address to open Appboard to after initialization.
 
     defaultAddress: '1234 MARKET ST'

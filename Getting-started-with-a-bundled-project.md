@@ -1,4 +1,4 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
+### [Back To Home](https://github.com/CityOfPhiladelphia/appboard/wiki)
 
 ## Software Installations Needed
 
@@ -16,9 +16,9 @@ This will create a package.json file within the project folder.
 
 You will then need to install packages with yarn which are dependencies and development dependencies for the project:
 
-    yarn add @cityofphiladelphia/mapboard account moment
+    yarn add @cityofphiladelphia/appboard account moment
 
-    yarn add babel-core babel-loader babel-preset-env cross-env css-loader file-loader style-loader webpack webpack-cli 
+    yarn add babel-core babel-loader babel-preset-env cross-env css-loader file-loader style-loader webpack webpack-cli
     webpack-dev-server --dev
 
 Add anything else below to make your package.json look like this:
@@ -37,7 +37,7 @@ Add anything else below to make your package.json look like this:
         "dev": "cross-env NODE_ENV=development webpack-dev-server"
       },
       "dependencies": {
-        "@cityofphiladelphia/mapboard": "2.0.0-17",
+        "@cityofphiladelphia/appboard": "0.0.11",
         "accounting": "^0.4.1",
         "moment": "^2.21.0"
       },
@@ -122,10 +122,10 @@ Create the file webpack.config.js.  Paste in this content:
               enforce: true,
               priority: 5,
             },
-            mapboard: {
-              test: /mapboard/,
+            appboard: {
+              test: /appboard/,
               chunks: 'initial',
-              name: 'mapboard',
+              name: 'appboard',
               priority: 10,
             },
           },
@@ -149,12 +149,12 @@ you'll need to add the following tags to your HTML file.
 ### JavaScript
 
 > These are best added to the bottom of the HTML file, just before the closing `</body>` tag.
-    
+
     <!-- JS: Foundation -->
     <script src="//code.jquery.com/jquery-3.2.1.min.js"></script>
     <script src="//code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
 
-    <!-- JS: Mapboard dependencies -->
+    <!-- JS: Appboard dependencies -->
     <script src="//unpkg.com/axios@0.16.2/dist/axios.min.js"></script>
     <script src="https://unpkg.com/leaflet@1.3.1/dist/leaflet.js"
             integrity="sha512-/Nsx9X4HebavoBvEBuyp3I7od5tA0UzAxs+j83KgC8PU0kgB4XiK4Lfe4y4cgBtaRJQEIFCW+oC506aPT2L1zw=="
@@ -168,23 +168,23 @@ you'll need to add the following tags to your HTML file.
     <script src="//streetsmart.cyclomedia.com/api/v18.4/StreetSmartApi.js"></script>
 
     <script src="vendor.js"></script>
-    <script src="mapboard.js"></script>
+    <script src="appboard.js"></script>
     <script src="app.js"></script>
 
-### Mapboard container
+### Appboard container
 
-Before we start configuring a Mapboard, we'll need an empty DOM element for it to mount to. Add a tag like this wherever you'd like your Mapboard to appear:
+Before we start configuring an Appboard, we'll need an empty DOM element for it to mount to. Add a tag like this wherever you'd like your Appboard to appear:
 
-    <div id="mapboard"></div>
+    <div id="appboard"></div>
 
 > You can use a different `id` and specify it in the config. See below for details.
 
 ## Initialization
 
-Now that we've imported the Mapboard JavaScript library into our main.js, we have access to the `Mapboard` global variable which allows us to create and configure the Mapboard itself. The basic pattern is:
+Now that we've imported the Appboard JavaScript library into our main.js, we have access to the `Appboard` global variable which allows us to create and configure the Appboard itself. The basic pattern is:
 
-    mapboard({
+    appboard({
       // config options will go here
     });
 
-Note that Mapboard won't initialize without some required options, so if you run that code you might get a few errors at this point.
+Note that Appboard won't initialize without some required options, so if you run that code you might get a few errors at this point.
