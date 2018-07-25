@@ -2,7 +2,7 @@
 
 ## What is Appboard?
 
-Appboard is a drop-in JavaScript component for exploring data about addresses.
+Appboard is a drop-in JavaScript component for exploring data about addresses.  It can be used as a template for creating any application which presents information about an address and for which a map is not required.
 
 Appboard uses components and functions from other libraries created by the City of Philadelphia, including:
 
